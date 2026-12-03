@@ -1,4 +1,4 @@
-# My video skills
+# brand-film-studio skill
 
 A reusable, product-agnostic skill set for premium product/brand films (commercials,
 launch films, explainers, reels) built with Claude Code. Every skill **asks you what
@@ -11,10 +11,10 @@ Pick one:
 
 ```bash
 # for every project on this machine
-mkdir -p ~/.claude/skills && cp -R ~/Downloads/my-video-skills/* ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -R ~/Downloads/brand-film-studio/* ~/.claude/skills/
 
 # or for one video project only
-mkdir -p .claude/skills && cp -R ~/Downloads/my-video-skills/* .claude/skills/
+mkdir -p .claude/skills && cp -R ~/Downloads/brand-film-studio/* .claude/skills/
 ```
 
 Then start a session in an empty folder and say something like
@@ -74,4 +74,4 @@ scene for a different video).
   brand's own idea.
 - Small thumbnails mislead; confirm text/occlusion at full resolution.
 - Respect API rate limits and bot protection; never bypass them.
-# brand-film-studio
+
